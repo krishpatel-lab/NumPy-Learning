@@ -6,6 +6,10 @@ I am currently learning **Data Science at Sheryians Coding School** and explorin
 
 This repository contains my class-wise Google Colab notebooks, practical examples, and coding exercises as I continue learning NumPy.
 
+## 🙌 Acknowledgement
+
+I would like to thank "TANISHQ VAYAS" for the valuable guidance, clear explanations, and continuous support throughout my NumPy learning journey at Sheryians Coding School.
+
 ## 📚 Course Topics & Learning Progress
 
 ### 📌 Class 01 – NumPy Fundamentals
@@ -31,6 +35,13 @@ This repository contains my class-wise Google Colab notebooks, practical example
 - NumPy Array Operations
 - Aggregate Functions
 
+### 📌 Class 04 – Advanced Array Operations
+
+- Fancy Indexing
+- Conditional Selection
+- Sorting and Ordering
+- Concatenation and Stacking
+
 ## 📂 Repository Structure
 
 ```text
@@ -39,7 +50,8 @@ NumPy-Learning/
 ├── Notebooks/
 │   ├── Class_01_Array_Generation.ipynb
 │   ├── Class_02.ipynb
-│   └── Class_03.ipynb
+│   ├── Class_03.ipynb
+│   └── Class_04.ipynb
 │
 └── README.md
 ```
